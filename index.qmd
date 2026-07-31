@@ -1,0 +1,42 @@
+---
+title: The epistemic turn in metrology
+author: Ewout ter Haar <ewout@usp.br>
+format: revealjs
+---
+
+## Introdução
+:::: {.columns}
+
+::: {.column width="50%"}
+Resumo de:
+
+* Dois capítulos em *Standardization in Measurement* (2015)
+* Vídeo do BIPM sobre nova [definição de incerteza no VIM4](https://www.youtube.com/watch?v=iHivi6UC5Uk)
+:::
+
+::: {.column width="50%"}
+![](figuras/standardization in measurement - cover.png){width=40%}
+
+![](figuras/capa video bipm.png){width=60%}
+
+:::
+
+::::
+
+## Relevância para o projeto Mexi
+* Se é verdade que a comunidade mais "exata" teve um "giro epistêmico", não devíamos ensinar isso?
+* Será que um "giro epistêmico" pode ajudar:
+  + criar guias que aliviam a ânsia (inapropriada) de chegar no resultado certo em atividades científicas experimentais e escolares?
+  + criar uma compreensão melhor o que é medir (uma *atividade*, não-passiva) e incerteza (uma avaliação *ativa*, do experimentador)?
+
+## De VIM1 (19??) até VIM3 (2007)
+
+
+## Existe *valor verdadeiro*?
+
+## Incerteza como dúvida que resta
+* De erro (diferença com valor verdadeiro) até incerteza
+* De incerteza até dúvida que resta após a medida.
+
+
+
