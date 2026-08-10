@@ -23,16 +23,72 @@ Resumo de:
 
 ::::
 
+## Giro epistêmico?
+
+De: 
+
+* descobrir como a realidade "realmente", objetivamente, verdadeiramente é, 
+
+para:
+
+* como construir conhecimento, modelos, interpretações
+
+Ou seja, inserir (mais) humanos no processo de medir.
+
 ## Relevância para o projeto Mexi
-* Se é verdade que a comunidade mais "exata" teve um "giro epistêmico", não devíamos ensinar isso?
+* Se é verdade que até a comunidade mais "exata" possível teve um "giro epistêmico", não devíamos ensinar isso?
 * Será que um "giro epistêmico" pode ajudar:
   + criar guias que aliviam a ânsia (inapropriada) de chegar no resultado certo em atividades científicas experimentais e escolares?
   + criar uma compreensão melhor o que é medir (uma *atividade*, não-passiva) e incerteza (uma avaliação *ativa*, do experimentador)?
 
-## De VIM1 (19??) até VIM3 (2007)
+## De VIM1 (1984) até VIM3 (2007)
+> [VIM1] measurement: set of operations having the object of determining the value of a quantity
+
+> [VIM3] measurement: process of experimentally obtaining one or more quantity values that can [*reasonably be attributed*]{color="red"} to a quantity
+
+## De VIM1 (1984) até VIM3 (2007)
+> [...] the naïve assumption that measurement is a ‘protocol of truth’, is possibly at the basis also of the already-quoted definition of ‘measurement’ given by the VIM1: (i) a determination process whose ideal outcome pre-exists to measurement itself; and such that (ii) the measurand has a single value. The VIM3 interprets instead measurement (see above) as a process (i) of attribution (ii) of one or more values. The definition is critically grounded on the delicate concept of ‘reasonable attribution’ of values.
+
+## De VIM1 (1984) até VIM3 (2007)
+
+Como seria a "atribuição razoável de valores"?
+
+> a significant hint may be drawn from the definition of a new concept: 
+
+> [VIM3] measurement model: mathematical relation among all quantities known to be involved in a measurement
+
+## De VIM1 (1984) até VIM3 (2007)
+
+> Hence, what was deemed to be a purely experimental activity is now understood as a knowledge-based, pragmatic process, *in which models play a primary role*. This is plausibly the main novelty in the latest edition of the VIM: *an epistemic turn* accepting that even measurement cannot convey ‘pure data’. [...] reliability of measurement results [...] derives from the appropriate design [...] of the *process*...
+
+## Existe um *valor verdadeiro*?
+From 'Error Approach' to 'Uncertainty Approach':
+> ...proponents of the ‘uncertainty approach’ argue that a proper measurement method, instead of trying to achieve a somewhat metaphysical ‘accuracy’, should rather only be described through an (epistemic) uncertainty, defined as a range of values that are thought be reasonably attributed to a quantity.
+
+>The objective of measurement in the Uncertainty Approach is not to determine a true value as closely as possible. Rather, it is assumed that the information from measurement only permits assignment of *an interval of reasonable values* to the measurand,
+
+## Existe um *valor verdadeiro*?
+From Frequentist Statistics to Bayesian Statistics in Measurement. Como obter "*an interval of reasonable values*"?
+
+O problema de frequentismo é que não lida bem com erros sistemáticos (repetidas medidas não te ensinam nada)
+
+## Existe um *valor verdadeiro*?
+
+> A measurement result may then take the form of a probability distribution expressing a statement about the given knowledge (or belief) of a group about the value of the quantity. The consequence is a displacement of the subject-matter of a measurement result, from the state of the measured object itself to the state of knowledge of the experimenter. For these reasons, the use of Bayesian methods in metrology is at the heart of an ongoing epistemic turn in metrology.
+
+## Existe um *valor verdadeiro*?
+
+> A change of focus: the search for metaphysical accuracy, characterized by inaccessible ideals like ‘error’ and ‘true value’, is replaced by a formulation centred on the epistemic notion of ‘measurement uncertainty’.
+
+> A change in representation: with the growth of the Bayesian viewpoint, a measurement result does not represent the physical state of the quantity measured any more. Instead, it formulates a claim about a personal or interpersonal state of knowledge quantified by epistemic probabilities.
 
 
-## Existe *valor verdadeiro*?
+## Existe um *valor verdadeiro*?
+
+> What is ‘definitional uncertainty’? It is essential here to stress the importance of the concept of ‘measurand’ that is the object of enquiry of a measuremen Since the 2008 edition of the VIM, it is acknowledged that the measurand is not to be defined as a ‘particular quantity (subject to measurement)’ but as an intended quantity, the ‘quantity intended to be measured’.
+
+Exemplo da espessura de uma folha de metal.
+
 
 ## Incerteza como dúvida que resta
 * De erro (diferença com valor verdadeiro) até incerteza
