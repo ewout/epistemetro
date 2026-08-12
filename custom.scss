@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+
+$body-bg: #fff;
+$body-color: #000;
+$link-color: blue;
+
+$presentation-font-size-root: 36px;
+$presentation-h2-font-size: 1.2em;
+
+/*-- scss:rules --*/
+
+.reveal .slide blockquote {
+  border-left: 3px solid $text-muted;
+  padding-left: 0.5em;
+}
